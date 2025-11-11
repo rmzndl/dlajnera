@@ -1,0 +1,449 @@
+.main-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 75vh;
+    text-align: center;
+}
+
+.main__title {
+    position: relative;
+    font-size: 51px;
+    z-index: 2;
+}
+
+.main__title:after {
+     content: url(https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6BCYu7zfReI5sHBK6w5pf1NT1RRtB7O-ke-IDs4MmUuGsQVwjPZiimBxOd7Rgn9T5RRTwGd_2nuxgLaRoQVEZxLt4vIJ8iRrsIn2K6XzTBmphhzE9L0J9xB5A3BesKGENObsDhp0n2he4orP96n1Ah2Q_J5SedkpJCZP1XuFaRgFXd9v_I-sgOJUVyi2_/s16000/%ED%95%98%EB%8A%98%EB%A1%9C%EA%B3%A06.webp);
+    display: block;
+    margin-top: 50px;
+    text-shadow: #C38B61 1px 1px, #000 0px 0px, #000 1px 1px, #000 2px 2px, #000 3px 3px, #C38B61 4px 4px, #000 5px 5px;
+    color: #FAECC5;
+    opacity: 0;
+    animation: fadeInEffect 1.5s 
+ease-in-out forwards;
+    filter: brightness(1.0) contrast(1.2) saturate(1.1) drop-shadow(0px 5px 10px rgba(0, 0, 0, 0.5));
+}
+@keyframes fadeInEffect {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.main-date {
+    opacity: 0;
+    position: relative;
+    z-index: 3;
+    font-size: 52px;
+    display: flex !important;
+    align-items: center;
+margin-top: 0px;
+    filter: drop-shadow(1px 1px 6px black);
+}
+
+.main-date span {
+    margin-top:20px;
+    font-size: 48px;
+    filter: drop-shadow(2px 2px 6px #000);
+    font-family: "HeirofLightBold" !important;
+    display: inline-block;
+    line-height: 1.2;
+    color: #fff;
+      
+}
+
+.main-date span:before {
+    content: "";
+    display: inline-block;
+    background-image: url("https://assets.playnccdn.com/static-nc-home/2.6.0/img/journey/event/prev_pc.png");
+    background-size: 40px 40px;
+    width: 40px;
+    height: 40px;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+
+.main-date span:after {
+    content: "";
+    display: inline-block;
+    background-image: url("https://assets.playnccdn.com/static-nc-home/2.6.0/img/journey/event/next_pc.png");
+    background-size: 40px 40px;
+    width: 40px;
+    height: 40px;
+    vertical-align: middle;
+    margin-left: 5px;
+}
+
+        .main-date1 {
+position: relative;
+    z-index: 3;
+    font-size: 52px;
+    display: flex !important;
+    align-items: center;
+    margin-top: 0px;
+    filter: drop-shadow(1px 1px 6px black);
+}
+
+.main-date1 span {
+margin-top: 0px;
+    font-size: 41px;
+    filter: drop-shadow(2px 2px 6px #000);
+    display: inline-block;
+    line-height: 1.2;
+    color: #fff;
+    font-weight: 500;
+}
+        
+
+
+        .kit-page-menu {
+        zoom:120%;
+        }
+
+		.video-text-overlay {
+  position: absolute;
+  top: 55%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  width: 100%;
+}
+
+.video-title {
+  font-size: 48px;
+  font-weight: bold;
+  margin: 0;
+  color:#fff;
+  background: linear-gradient(to bottom, #fbfaf9 39%, #facf79 64%, #d56807 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  line-height: 1.2;
+  font-family: "HeirofLightBold" !important;
+  filter: drop-shadow(2px 4px 6px black);
+}
+
+.video-subtitle {
+background: linear-gradient(to bottom, #fff 50%, #eaeaea 50%, #eaeaea 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  font-size: 21px;
+  margin: 5px 0 0;
+font-weight:bold;
+filter: drop-shadow(2px 4px 6px black);
+}
+
+@media screen and (max-width: 1024px) {
+.video-text-overlay {
+top:50%;
+}
+.video-title {
+  font-size: 32px;
+  }
+  .video-subtitle {
+  margin-top:0;
+  }
+
+  }
+
+
+@media screen and (max-width: 1024px) {
+.kit-page-menu {
+            margin-top: 178px !important;
+            zoom:80% !important;
+        }
+    .main-container {
+        height: auto;
+        height: 50vh !important;
+        padding: 10vh 0;
+    }
+
+ .main__title {
+        /* padding-top: 100px; */
+        font-size: 40px;
+        margin-bottom: 1vh;
+        zoom: 50%;
+    }
+
+    .main-date {
+        font-size: 7px;
+    }
+
+	.main-date1 span {
+        font-size: 21px;
+    }
+
+    .main-date span {
+        font-size: 24px;
+    }
+
+.main-date span:before,
+.main-date span:after {
+display:none;
+}
+
+    #showsidebar1 img, #showsidebar2 img, #showsidebar3 img {
+        height: 100px !important;
+    }
+
+    #showsidebar3 {
+        bottom: 36% !important;
+    }
+
+    #showsidebar2 {
+        bottom: 22% !important;
+    }
+
+    #showsidebar1 {
+        bottom: 8% !important;
+    }
+}
+
+.kit-page--fullpage-fade .kit-page__bg--player {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translateX(-50%) translateY(-50%);
+    z-index: 0;
+    background: none;
+}
+
+.kit-page-menu .kit-page-menu__item a {
+    font-family: 'HeirofLightBold';
+}
+
+  .kit-page-menu {
+    position: absolute;
+    top: 55%;
+    left: 0;
+    width: 588px;
+    height: 883px;
+    margin-top: -442px;
+    background: url(https://assets.playnccdn.com/res/lineagem/update/2025/250214_update/4th/pc/img/common/70285c3518bda3684c2ff523dc450ea3ef62fe69.webp) no-repeat 50% 0;
+    margin-top: -28px;
+    margin-left: -261px;
+}
+
+.kit-page-menu__ul {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 400px;
+    height: 350px;
+    margin-top: -175px;
+    margin-left: -200px;
+    height: 350px !important;
+    margin-top: -139px;
+    margin-left: -182px;
+}
+
+.kit-page-menu__link:hover:after {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+.kit-page-menu__link:hover:before {
+    transform: translateX(0);
+    opacity: 0;
+}
+
+.kit-page-menu .kit-page-menu__item {
+    text-align: left;
+    text-indent: 0 !important;
+    overflow: visible !important;
+    white-space: normal !important;
+    white-space: nowrap;
+    overflow: hidden;
+    width: 200px;
+    height: 43px;
+    margin-left: 156px;
+}
+
+.kit-page-menu .kit-page-menu__item:before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 197px;
+    height: 99px;
+    margin-top: -50px;
+    background: url(https://assets.playnccdn.com/res/lineagem/update/2025/250214_update/4th/pc/img/common/7c1273593b4d79d8124097effd2e3116ec937871.webp) no-repeat 0 0;
+    margin-top: -61px;
+    opacity: 0;
+    transition: opacity .5s linear;
+    z-index: -1;
+}
+
+.kit-page-menu .kit-page-menu__item:after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 20px;
+    height: 23px;
+    margin-top: -12px;
+    background: url(https://assets.playnccdn.com/res/lineagem/update/2025/250214_update/4th/pc/img/common/5867e3e99825b5b5e0d1f83ad78440247ea8ef66.webp) no-repeat 0 0;
+    margin-left: 17px;
+    margin-top: -20px;
+    opacity: 0;
+    transition: opacity .5s linear;
+    z-index: -1;
+}
+
+.kit-page-menu .kit-page-menu__item a {
+    position: absolute;
+    padding-left: 50px;
+    display: block;
+    width: 100%;
+    height: 100%;
+    font-weight: bold;
+    font-size: 16px;
+    color: #fff;
+    -webkit-background-clip: text;
+    color: transparent;
+    background-image: linear-gradient(to bottom, #c9b274 10%, #fff 70%);
+    transition: background-image 0.5s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.kit-page-menu .kit-page-menu__item a:hover {
+    background-image: linear-gradient(to bottom, #fff 30%, #c9b274 70%);
+    transform: scale(1.1);
+}
+
+.kit-page-menu .kit-page-menu__item a:after,
+.kit-page-menu .kit-page-menu__item a:before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 15px;
+    width: 210px;
+    height: 43px;
+    background: url(https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIikcLtl6Vg8ENdvG9nK571tNjNB4WpmwfUR_mgzPl7iJllNIf-5w5el4xC8gEzzANW0UD9koqhpqMk-0KSxFGqSrK-8HjLVabE5dk6PY2hjhdMp6LLXmAu-GfMeYmPRgQFeivH0dj5kp6iDGf2A4t6K0fO2ZnfpDK1n2VTn6El9aKEekjO4GXOZiE6RCy/s1600/bbbc.webp) no-repeat 0 0;
+    transition: opacity .4s ease-in-out;
+    z-index: -1;
+}
+
+.kit-page-menu .kit-page-menu__item--active:before {
+    opacity: 1;
+}
+
+.kit-page-menu .kit-page-menu__item--active:after {
+    animation: effectNavi 1.5s linear infinite;
+    transform-style: preserve-3d;
+    opacity: 1;
+}
+
+.kit-page-menu__item--active a:before,
+.kit-page-menu__item--active a:after {
+    content: none !important;
+}
+
+.kit-page-menu .kit-page-menu__item--0 a:before {
+    background-position-y: -38px;
+}
+
+.kit-page-menu .kit-page-menu__item--0 a:after {
+    background-position: 100% -38px;
+}
+
+.kit-page-menu .kit-page-menu__item--1 a:before {
+    background-position-y: -80px;
+}
+
+.kit-page-menu .kit-page-menu__item--1 a:after {
+    background-position: 100% -80px;
+}
+
+.kit-page-menu .kit-page-menu__item--2 a:before {
+    background-position-y: -123px;
+}
+
+.kit-page-menu .kit-page-menu__item--2 a:after {
+    background-position: 100% -123px;
+}
+
+.kit-page-menu .kit-page-menu__item--3 a:before {
+    background-position-y: -167px;
+}
+
+.kit-page-menu .kit-page-menu__item--3 a:after {
+    background-position: 100% -167px;
+}
+
+.kit-page-menu .kit-page-menu__item--4 a:before {
+    background-position-y: -212px;
+}
+
+.kit-page-menu .kit-page-menu__item--4 a:after {
+    background-position: 100% -212px;
+}
+
+.kit-page-menu .kit-page-menu__item--5 a:before {
+    background-position-y: -256px;
+}
+
+.kit-page-menu .kit-page-menu__item--5 a:after {
+    background-position: 100% -256px;
+}
+
+.kit-page-menu .kit-page-menu__item--6 a:before {
+    background-position-y: -297px;
+}
+
+.kit-page-menu .kit-page-menu__item--6 a:after {
+    background-position: 100% -297px;
+}
+
+.kit-page-menu .kit-page-menu__item--7 a:before {
+    background-position-y: -341px;
+}
+
+.kit-page-menu .kit-page-menu__item--7 a:after {
+    background-position: 100% -341px;
+}
+
+.kit-page-menu .kit-page-menu__item--8 a:before {
+    background-position-y: -386px;
+}
+
+.kit-page-menu .kit-page-menu__item--8 a:after {
+    background-position: 100% -386px;
+}
+
+.kit-page-menu .kit-page-menu__item--9 a:before {
+    background-position-y: -430px;
+}
+
+.kit-page-menu .kit-page-menu__item--9 a:after {
+    background-position: 100% -430px;
+}
+
+@keyframes effectNavi {
+    0% {
+        transform: translateY(0) rotateY(0deg);
+    }
+
+    30% {
+        transform: translateY(0) rotateY(54deg);
+    }
+
+    50% {
+        transform: translateY(-5px) rotateY(90deg);
+    }
+
+    70% {
+        transform: translateY(0) rotateY(54deg);
+    }
+
+    to {
+        transform: translateY(0) rotateY(0deg);
+    }
+}
+    
+   
